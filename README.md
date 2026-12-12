@@ -1,2 +1,33 @@
-# 10fm
-Listen to 10 FM, an internet radio station from Lithuania, on Windows. Download-only: the app, not the station.
+<img src="icon.png" width="96" align="right">
+
+# 10 FM
+
+**Listen to 10 FM on your computer.** 10 FM is an internet radio station from Lithuania that plays music 24/7, with news, weather and a time check every hour from 7:00 to 22:00.
+
+![10 FM](screenshot.png)
+
+## Download
+
+Get **`10FM.exe`** from **[Releases](../../releases/latest)** (Windows 10 and 11) and run it. No installation.
+
+- If Windows says "Windows protected your PC", choose **More info → Run anyway** (the app is not code-signed).
+- 10 FM uses the **Microsoft Edge WebView2 Runtime**, which Windows 10 / 11 almost always already has.
+
+## What it does
+
+- See what's playing now, what's up next and when the next news is
+- Like or dislike songs, request a song, sleep timer, share
+- **Keeps playing when you close the window** — the 10 FM icon stays next to the clock. Click it to open the window again; right-click for more
+- **Media keys** on your keyboard: ⏯ play / pause
+- **Start with Windows** (right-click the icon) — starts quietly next to the clock
+- **Updates by itself** — checks once a day and, with one click, downloads the new version and restarts
+
+## Also on phones
+
+There are 10 FM apps for Android and iPhone too — ask on the station's page.
+
+## About this repository
+
+This repository only holds the ready-made app for download. The station itself and the app's source code are not public.
+
+© 2026 Vakaris Jonas Jankauskas (SantaNarko). Free to download and use for listening; see [LICENSE](LICENSE).

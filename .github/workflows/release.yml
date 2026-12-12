@@ -1,0 +1,25 @@
+name: Release
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v1.0.0)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -s releases/10FM.exe && head -c 2 releases/10FM.exe | grep -q MZ
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag }}
+          name: 10 FM ${{ inputs.tag }}
+          make_latest: true
+          body: |
+            **10 FM for Windows** — listen to 10 FM, keeps playing next to the clock, media keys, start with Windows, and it updates itself.
+
+            Download **10FM.exe** and run it (Windows 10 / 11). If Windows SmartScreen appears: **More info → Run anyway**.
+          files: releases/10FM.exe
