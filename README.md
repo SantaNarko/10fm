@@ -15,6 +15,7 @@ Get **`10FM.exe`** from **[Releases](../../releases/latest)** (Windows 10 and 11
 
 ## What it does
 
+- **Starts playing as soon as you open it**
 - See what's playing now, what's up next and when the next news is
 - Like or dislike songs, request a song, sleep timer, share
 - **Keeps playing when you close the window** — the 10 FM icon stays next to the clock. Click it to open the window again; right-click for more
@@ -25,6 +26,13 @@ Get **`10FM.exe`** from **[Releases](../../releases/latest)** (Windows 10 and 11
 ## Also on phones
 
 There are 10 FM apps for Android and iPhone too — ask on the station's page.
+
+## Changes
+
+### 1.0.1
+- Fixed: on some computers the window stayed white and stopped responding. The page now always fills the window and follows the screen scale.
+- Starts playing as soon as you open the app (not when it starts quietly with Windows).
+- Keeps a small log at `%LOCALAPPDATA%\10FM\10fm.log` to help with problems.
 
 ## About this repository
 
