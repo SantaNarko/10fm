@@ -38,4 +38,4 @@ There are 10 FM apps for Android and iPhone too — ask on the station's page.
 
 This repository only holds the ready-made app for download. The station itself and the app's source code are not public.
 
-© 2026 Vakaris Jonas Jankauskas (SantaNarko). Free to download and use for listening; see [LICENSE](LICENSE).
+© 2026 Vakaris Jonas Jankauskas (Vakajank-cy). Free to download and use for listening; see [LICENSE](LICENSE).
